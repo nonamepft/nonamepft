@@ -56,14 +56,6 @@ Tech: Python, FastAPI, OpenAI API, ChromaDB
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nonamepft&show_icons=true&theme=tokyonight" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nonamepft&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ### 📫 Contact Me
 * Telegram: https://t.me/yladickdev
 * Email: yladickdev@gmail.com  
